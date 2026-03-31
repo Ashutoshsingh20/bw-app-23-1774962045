@@ -1,4 +1,4 @@
-# Bw App 23 1774962045
+# Halo Grid
 
 Monochrome light-themed ops dashboard with Express API and static UI.
 
